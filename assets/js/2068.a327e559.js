@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_portfolio=self.webpackChunkmy_portfolio||[]).push([[2068],{32068:(e,o,r)=>{r.d(o,{createInfoServices:()=>s.v});var s=r(41366);r(58198)}}]);

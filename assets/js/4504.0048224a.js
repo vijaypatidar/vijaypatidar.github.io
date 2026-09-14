@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_portfolio=self.webpackChunkmy_portfolio||[]).push([[4504],{34504:(e,r,o)=>{o.d(r,{createTreemapServices:()=>p.d});var p=o(43758);o(58198)}}]);
