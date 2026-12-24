@@ -14,6 +14,15 @@ import {
 
 const projects: Project[] = [
   {
+    id: "project-4",
+    title: "My Gmail Cleaner",
+    description:
+      "My Gmail Cleaner is an experimental Java and Spring Boot application that uses a locally hosted Ollama model to classify Gmail messages. It can move messages classified as spam, promotions, or phishing to Gmail Trash.",
+    gitRepo: "https://github.com/vijaypatidar/my-gmail-cleaner",
+    startTime: "Dec 2026",
+    endTime: "Jan 2027",
+  },
+  {
     id: "project-1",
     title: "Boolean Algebra",
     description:
